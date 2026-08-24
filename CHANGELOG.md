@@ -2,6 +2,13 @@
 
 All notable changes to Vouchline are documented here.
 
+## [0.3.3] — 2026-08-24
+
+### Fixed
+
+- Convert out-of-range numeric OTLP `startTimeUnixNano` values into the typed `InputError` contract instead of leaking platform-specific `OverflowError`, `OSError`, or `ValueError` exceptions.
+- Preserve the existing compatibility fallback for missing, non-numeric, or non-positive timestamps.
+
 ## [0.3.2] — 2026-08-20
 
 ### Fixed
