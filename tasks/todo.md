@@ -20,12 +20,12 @@
 - [x] Clean-install verification
 - [x] GitHub publication and action verification
 
-## Vouchline 0.2 release-candidate additions
+## Vouchline shipped extensions
 
 - [x] Baseline artifact comparison with deterministic findings
 - [x] JSON, SARIF 2.1.0, and JUnit XML renderers
 - [x] OTLP/JSON adapter with bounded GenAI/MCP attribute mapping
-- [ ] MCP/JSONL importer that performs no network access (future)
+- [x] MCP/JSONL importer that performs no network access
 - [x] Contract fixtures for adapter normalization and schema compatibility
 - [ ] Optional rebuildable SQLite index (future)
 - [ ] Optional detached attestation interface and verification errors (future)

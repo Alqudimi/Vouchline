@@ -4,14 +4,14 @@
 
 | Version | Supported |
 |---|---|
-| `0.1.x` | Yes, for security fixes |
-| Older versions | No |
+| `0.3.x` | Yes, for security fixes |
+| `0.2.x` and older | No |
 
 ## Security model
 
-Vouchline treats input JSONL and artifact files as untrusted. The MVP validates strict schemas, bounds event count and input bytes, redacts sensitive keys and common credential patterns before writing, canonicalizes data before hashing, and uses a replay engine that does not execute commands or make network requests.
+Vouchline treats input JSONL and artifact files as untrusted. The current release validates strict schemas, bounds event count and input bytes, redacts sensitive keys and common credential patterns before writing, canonicalizes data before hashing, and uses a replay engine that does not execute commands or make network requests.
 
-The SHA-256 chain is an integrity check. It does not authenticate the producer, provide non-repudiation, or protect an artifact if the attacker can rewrite both the events and the manifest. Use signed detached attestations and a trusted key distribution process for those requirements; signing is not implemented in the MVP.
+The SHA-256 chain is an integrity check. It does not authenticate the producer, provide non-repudiation, or protect an artifact if the attacker can rewrite both the events and the manifest. Use signed detached attestations and a trusted key distribution process for those requirements; signing is not implemented.
 
 Vouchline is not a sandbox. Do not pass untrusted commands to it expecting replay or validation to contain those commands. Use an OS-level sandbox, container, or VM for untrusted execution.
 
